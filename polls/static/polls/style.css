@@ -1,0 +1,11 @@
+li a {
+    color: green;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+body {
+    background: #f0f8ff;
+    font-family: Arial, sans-serif;
+    margin: 40px;
+}
